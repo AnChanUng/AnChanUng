@@ -7,7 +7,7 @@
 - KB국민은행 | 디지털 서포터즈 (2024.01 ~ 2024.02)
 
 ### Projects
-- [나의쿠키](https://mycookie.dev) | 개발자 취업 준비 올인원 플랫폼 운영중 (2026.09 ~ ing)
+- [마이쿠키](https://mycookie.dev) | 개발자 올인원 학습 플랫폼 운영중 (2026.09 ~ ing)
 
 ### Education
 - 삼성청년 SW·AI 아카데미(SSAFY) 16기 (2026.07 ~ ing)
